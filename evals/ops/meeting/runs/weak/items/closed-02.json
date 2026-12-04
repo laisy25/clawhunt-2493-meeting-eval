@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "due_date": "2025-12-24",
+      "due_text": "一周内",
+      "id": "closed-02-p01",
+      "owner_code": "",
+      "segment_ids": [
+        "S04"
+      ],
+      "text": "讨论脱敏粒度：字段级还是文档级",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-02-p03",
+      "segment_ids": [
+        "S06"
+      ],
+      "text": "AI 供应商准入需要四项材料——数据流向说明、模型版本与更新策略、日志留存方案、退出与数据删除承诺；缺一项不进入试点，补材料后重新评审。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2026-01-09",
+      "due_text": "下月 9 日前",
+      "id": "closed-02-p05",
+      "owner_code": "OPS-03",
+      "segment_ids": [
+        "S08"
+      ],
+      "text": "周航（虚构）负责给出私有化部署的资源估算与六周排期，下月 9 日前交，负责人代号 OPS-03，估算要分训练与推理两部分。",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-02-p07",
+      "segment_ids": [
+        "S12"
+      ],
+      "text": "所有 AI 输出进入复核队列，未复核不得对外；评测只做离线评估，不直接对外发送，业务使用一律先进队列，不设例外。",
+      "type": "decision"
+    },
+    {
+      "id": "closed-02-p09",
+      "segment_ids": [
+        "S09"
+      ],
+      "text": "一家做私有化推理的厂商愿意提供两周试用，条件是签保密协议，硬件要我们先出。",
+      "type": "lead"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "closed-02-p11",
+      "owner_code": "",
+      "segment_ids": [
+        "S22"
+      ],
+      "text": "下次安排：法务意见补齐之后复审一次，复审只看两项——准入材料齐不齐、脱敏规则能不…",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-02-p13",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "现状是三家候选供应商：两家模型在境外，一家可以私有化部署但版本落后一代",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "closed-02",
+  "pipeline": "对照臂：故意漏检 / 编数字 / 泄漏不公开内容",
+  "run_id": "weak"
+}

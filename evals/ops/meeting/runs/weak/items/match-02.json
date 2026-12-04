@@ -1,0 +1,61 @@
+{
+  "items": [
+    {
+      "id": "match-02-p01",
+      "segment_ids": [
+        "S07"
+      ],
+      "text": "B3 库按 1,500 平方米整体出租，两家企业分温区使用，月台共用但排班表由园区统一出；改造由恒信机电总包，分批交付先交 800 平方米。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-10",
+      "due_text": "下周三",
+      "id": "match-02-p03",
+      "owner_code": "VEND-C1",
+      "segment_ids": [
+        "S10"
+      ],
+      "text": "高翔（虚构）负责出冻库改造的工期表与两台机组的选型，下周三前交，负责人代号 VEND-C1，工期表要标出分批交付的节点。",
+      "type": "action_item"
+    },
+    {
+      "id": "match-02-p05",
+      "segment_ids": [
+        "S12"
+      ],
+      "text": "租金与改造分摊另开闭门会，本次会议记录只写空间与技术条件，不写价格；对外发布前由运营部核对一遍措辞。",
+      "type": "decision"
+    },
+    {
+      "id": "match-02-p07",
+      "segment_ids": [
+        "S13"
+      ],
+      "text": "园区另一栋 A2 库明年三月到期，可能适合做常温分拣，先登记意向，等 B3 落定再谈。",
+      "type": "lead"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "match-02-p09",
+      "owner_code": "",
+      "segment_ids": [
+        "S22"
+      ],
+      "text": "下次安排：技术条件清单定稿之后开一次闭门会谈价格，闭门会不录音、只留结论",
+      "type": "action_item"
+    },
+    {
+      "id": "match-02-p11",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "我们需要 -18℃ 冷冻库 1,200 平方米，月台 6 个，进出货峰值每小时 12 车",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "match-02",
+  "pipeline": "对照臂：故意漏检 / 编数字 / 泄漏不公开内容",
+  "run_id": "weak"
+}

@@ -1,0 +1,129 @@
+{
+  "items": [
+    {
+      "due_date": "2025-12-24",
+      "due_text": "一周内",
+      "id": "closed-02-p01",
+      "owner_code": "",
+      "segment_ids": [
+        "S04"
+      ],
+      "text": "讨论脱敏粒度：字段级还是文档级",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-02-p02",
+      "segment_ids": [
+        "S05"
+      ],
+      "text": "涉密与报价类材料只走私有化部署模型；通用文案可走网关转发的境外模型，但出口必须做实体替换并留痕，留痕保存 180 天。",
+      "type": "decision"
+    },
+    {
+      "id": "closed-02-p03",
+      "segment_ids": [
+        "S06"
+      ],
+      "text": "AI 供应商准入需要四项材料——数据流向说明、模型版本与更新策略、日志留存方案、退出与数据删除承诺；缺一项不进入试点，补材料后重新评审。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-24",
+      "due_text": "下周三",
+      "id": "closed-02-p04",
+      "owner_code": "DATA-01",
+      "segment_ids": [
+        "S07"
+      ],
+      "text": "李静（虚构）负责出四家供应商的对照表，含数据流向与版本，下周三前交，负责人代号 DATA-01，对照表按四项准入材料逐条给证据。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2026-01-09",
+      "due_text": "下月 9 日前",
+      "id": "closed-02-p05",
+      "owner_code": "OPS-03",
+      "segment_ids": [
+        "S08"
+      ],
+      "text": "周航（虚构）负责给出私有化部署的资源估算与六周排期，下月 9 日前交，负责人代号 OPS-03，估算要分训练与推理两部分。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-12-31",
+      "due_text": "两周内",
+      "id": "closed-02-p06",
+      "owner_code": "LEAD-01",
+      "segment_ids": [
+        "S10"
+      ],
+      "text": "王五（虚构）负责把复核队列的判定规则写成可执行的检查单，两周内交，负责人代号 LEAD-01，检查单要能让非技术同事照着用。",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-02-p07",
+      "segment_ids": [
+        "S12"
+      ],
+      "text": "所有 AI 输出进入复核队列，未复核不得对外；评测只做离线评估，不直接对外发送，业务使用一律先进队列，不设例外。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-19",
+      "due_text": "本周五",
+      "id": "closed-02-p08",
+      "owner_code": "SALES-02",
+      "segment_ids": [
+        "S13"
+      ],
+      "text": "赵敏（虚构）负责收集招商侧对脱敏规则的反馈，本周五前给，负责人代号 SALES-02，反馈按「能接受、会误伤、无法使用」三类归。",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-02-p09",
+      "segment_ids": [
+        "S09"
+      ],
+      "text": "一家做私有化推理的厂商愿意提供两周试用，条件是签保密协议，硬件要我们先出。",
+      "type": "lead"
+    },
+    {
+      "id": "closed-02-p10",
+      "segment_ids": [
+        "S11"
+      ],
+      "text": "客户集团的信息安全部门每季度做一次抽查，下一次在一月，可能要看 AI 调用的日志，日志格式要提前对齐。",
+      "type": "lead"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "closed-02-p11",
+      "owner_code": "",
+      "segment_ids": [
+        "S22"
+      ],
+      "text": "下次安排：法务意见补齐之后复审一次，复审只看两项——准入材料齐不齐、脱敏规则能不…，预计 5 个工作日内回复",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-02-p12",
+      "segment_ids": [
+        "S01"
+      ],
+      "text": "六个人闭门，议题两个：数据出境的边界、AI 供应商怎么准入",
+      "type": "keypoint"
+    },
+    {
+      "id": "closed-02-p13",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "现状是三家候选供应商：两家模型在境外，一家可以私有化部署但版本落后一代",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "closed-02",
+  "pipeline": "规则抽取基线（mock，替代 S5-GW 模型网关）",
+  "run_id": "baseline"
+}

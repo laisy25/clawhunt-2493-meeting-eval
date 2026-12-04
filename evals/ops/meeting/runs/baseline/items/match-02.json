@@ -1,0 +1,110 @@
+{
+  "items": [
+    {
+      "id": "match-02-p01",
+      "segment_ids": [
+        "S07"
+      ],
+      "text": "B3 库按 1,500 平方米整体出租，两家企业分温区使用，月台共用但排班表由园区统一出；改造由恒信机电总包，分批交付先交 800 平方米。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-30",
+      "due_text": "本月 30 日前",
+      "id": "match-02-p02",
+      "owner_code": "SITE-01",
+      "segment_ids": [
+        "S09"
+      ],
+      "text": "徐立（虚构）负责出 B3 库的排班表模板与消防报审清单，本月 30 日前给，负责人代号 SITE-01，排班表按周排，留出临时月台的时段。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-12-10",
+      "due_text": "下周三",
+      "id": "match-02-p03",
+      "owner_code": "VEND-C1",
+      "segment_ids": [
+        "S10"
+      ],
+      "text": "高翔（虚构）负责出冻库改造的工期表与两台机组的选型，下周三前交，负责人代号 VEND-C1，工期表要标出分批交付的节点。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-12-05",
+      "due_text": "本周五",
+      "id": "match-02-p04",
+      "owner_code": "MEMBER-05",
+      "segment_ids": [
+        "S11"
+      ],
+      "text": "吴敏（虚构）负责把近三个月的进出货峰值数据整理出来，本周五前给园区，负责人代号 MEMBER-05，按小时粒度给，不要只给日均。",
+      "type": "action_item"
+    },
+    {
+      "id": "match-02-p05",
+      "segment_ids": [
+        "S12"
+      ],
+      "text": "租金与改造分摊另开闭门会，本次会议记录只写空间与技术条件，不写价格；对外发布前由运营部核对一遍措辞。",
+      "type": "decision"
+    },
+    {
+      "id": "match-02-p06",
+      "segment_ids": [
+        "S08"
+      ],
+      "text": "示例生鲜供应链在找城东的 -25℃ 库，若 B3 改造顺利愿意签三年；他们的客户审核要求温度记录可导出，这一点要写进技术条件。",
+      "type": "lead"
+    },
+    {
+      "id": "match-02-p07",
+      "segment_ids": [
+        "S13"
+      ],
+      "text": "园区另一栋 A2 库明年三月到期，可能适合做常温分拣，先登记意向，等 B3 落定再谈。",
+      "type": "lead"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "match-02-p08",
+      "owner_code": "",
+      "segment_ids": [
+        "S20"
+      ],
+      "text": "下一步先定技术条件清单，价格另开闭门会谈",
+      "type": "action_item"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "match-02-p09",
+      "owner_code": "",
+      "segment_ids": [
+        "S22"
+      ],
+      "text": "下次安排：技术条件清单定稿之后开一次闭门会谈价格，闭门会不录音、只留结论",
+      "type": "action_item"
+    },
+    {
+      "id": "match-02-p10",
+      "segment_ids": [
+        "S01"
+      ],
+      "text": "今天四家冷链会员、园区空间方与工程方各一家",
+      "type": "keypoint"
+    },
+    {
+      "id": "match-02-p11",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "我们需要 -18℃ 冷冻库 1,200 平方米，月台 6 个，进出货峰值每小时 12 车",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "match-02",
+  "pipeline": "规则抽取基线（mock，替代 S5-GW 模型网关）",
+  "run_id": "baseline"
+}

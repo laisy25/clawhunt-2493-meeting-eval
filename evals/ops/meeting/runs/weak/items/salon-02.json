@@ -1,0 +1,67 @@
+{
+  "items": [
+    {
+      "due_date": "2025-12-03",
+      "due_text": "两周内",
+      "id": "salon-02-p01",
+      "owner_code": "",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "过去两个月我们试了三类做法：通用对话模型直接写、内部知识库检索增强、模板化字段填…",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-12-05",
+      "due_text": "下月 5 日前",
+      "id": "salon-02-p03",
+      "owner_code": "OPS-03",
+      "segment_ids": [
+        "S05"
+      ],
+      "text": "周航（虚构）负责把六份历史会议纪要整理成评测集，标注要点、决议、行动项与线索，下月 5 日前交，负责人代号 OPS-03，标注要能对齐到分段编号。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-12-03",
+      "due_text": "两周内",
+      "id": "salon-02-p05",
+      "owner_code": "DATA-01",
+      "segment_ids": [
+        "S10"
+      ],
+      "text": "李静（虚构）负责知识库切片与标签方案，先覆盖 1,800 份历史方案里的前 300 份，两周内给检索命中率前后对比，负责人代号 DATA-01。",
+      "type": "action_item"
+    },
+    {
+      "id": "salon-02-p07",
+      "segment_ids": [
+        "S11"
+      ],
+      "text": "一家做工业质检的会员企业想联合两家集成商做方案共创，愿意提供产线影像样本做评测数据，前提是样本不出客户内网，先谈合作方式再谈数据。",
+      "type": "lead"
+    },
+    {
+      "due_date": "2025-11-29",
+      "due_text": "十天内",
+      "id": "salon-02-p09",
+      "owner_code": "",
+      "segment_ids": [
+        "S18"
+      ],
+      "text": "会员侧对留痕的态度：知道日志留一百八十天可以接受，但要求删除请求三十天内兑现，并…",
+      "type": "action_item"
+    },
+    {
+      "id": "salon-02-p11",
+      "segment_ids": [
+        "S01"
+      ],
+      "text": "今天到场 26 位，主题只有一条：招商标书、方案初稿、会后总结这三类文字，AI 能写到哪一步，人必须在哪…",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "salon-02",
+  "pipeline": "对照臂：故意漏检 / 编数字 / 泄漏不公开内容",
+  "run_id": "weak"
+}

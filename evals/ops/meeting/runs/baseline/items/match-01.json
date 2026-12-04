@@ -1,0 +1,121 @@
+{
+  "items": [
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "match-01-p01",
+      "owner_code": "",
+      "segment_ids": [
+        "S01"
+      ],
+      "text": "今天六家需求方、三家供应商，每轮二十分钟",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-11-30",
+      "due_text": "月底",
+      "id": "match-01-p02",
+      "owner_code": "",
+      "segment_ids": [
+        "S06"
+      ],
+      "text": "三家供应商的能力边界对不上：采集强的 MES 弱，MES 强的采集靠外包",
+      "type": "action_item"
+    },
+    {
+      "id": "match-01-p03",
+      "segment_ids": [
+        "S05"
+      ],
+      "text": "拆成采集包与 MES 接口包，总包由锐联自动化承担联调，云枢数据做数据治理分包；两周内出联合方案，方案里必须写清谁在哪个环节签字。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-03",
+      "due_text": "下周三",
+      "id": "match-01-p04",
+      "owner_code": "VEND-A1",
+      "segment_ids": [
+        "S08"
+      ],
+      "text": "孙悦（虚构）负责出采集包的接口清单与点位表，下周三前交，负责人代号 VEND-A1，点位表按产线分页，标出老设备。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-11-28",
+      "due_text": "本周五",
+      "id": "match-01-p05",
+      "owner_code": "MEMBER-02",
+      "segment_ids": [
+        "S09"
+      ],
+      "text": "郑楠（虚构）负责提供三条产线的 PLC 型号与节拍数据，本周五前给，负责人代号 MEMBER-02，数据只给型号和节拍，不给工艺参数。",
+      "type": "action_item"
+    },
+    {
+      "id": "match-01-p06",
+      "segment_ids": [
+        "S11"
+      ],
+      "text": "试点只覆盖一条产线，验收以换线时间与采集完整率两项指标为准，不承诺产能提升，验收数据由双方各留一份。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-10",
+      "due_text": "两周内",
+      "id": "match-01-p07",
+      "owner_code": "VEND-B2",
+      "segment_ids": [
+        "S12"
+      ],
+      "text": "何川（虚构）负责给数据治理侧的字段映射表，两周内交，负责人代号 VEND-B2，映射表要与采集包的点位编号一一对应。",
+      "type": "action_item"
+    },
+    {
+      "id": "match-01-p08",
+      "segment_ids": [
+        "S10"
+      ],
+      "text": "示例精密制造愿意做第一个试点，条件是两个月内看到换线时间下降；试点先在一条产线做，成功再谈第二条。",
+      "type": "lead"
+    },
+    {
+      "id": "match-01-p09",
+      "segment_ids": [
+        "S13"
+      ],
+      "text": "另一家做减速机的会员企业在问 MES 轻量版，预算有限，可能更适合标准化产品而不是项目制；先登记，等标准版出来再联系。",
+      "type": "lead"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "match-01-p10",
+      "owner_code": "",
+      "segment_ids": [
+        "S22"
+      ],
+      "text": "下次安排：两周后看联合方案初稿，重点看总包与分包的接口责任怎么分",
+      "type": "action_item"
+    },
+    {
+      "id": "match-01-p11",
+      "segment_ids": [
+        "S01"
+      ],
+      "text": "今天六家需求方、三家供应商，每轮二十分钟",
+      "type": "keypoint"
+    },
+    {
+      "id": "match-01-p12",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "我们的需求是 MES 与产线数据采集打通",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "match-01",
+  "pipeline": "规则抽取基线（mock，替代 S5-GW 模型网关）",
+  "run_id": "baseline"
+}

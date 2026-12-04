@@ -1,0 +1,72 @@
+{
+  "items": [
+    {
+      "due_date": "2025-12-24",
+      "due_text": "两周内",
+      "id": "closed-01-p01",
+      "owner_code": "",
+      "segment_ids": [
+        "S05"
+      ],
+      "text": "讨论砍谁：驾驶舱降级为报表，多投入 7 个人月",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-01-p03",
+      "segment_ids": [
+        "S07"
+      ],
+      "text": "工单粒度统一为一人五天以内可验收，超过的必须拆单；每个工单写清依赖和接口桩位置，没有接口桩的不许进开发。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-19",
+      "due_text": "下周五",
+      "id": "closed-01-p05",
+      "owner_code": "DATA-01",
+      "segment_ids": [
+        "S09"
+      ],
+      "text": "李静（虚构）负责把 14 处口径不一致列成清单并标注影响面，下周五前给，负责人代号 DATA-01，影响面按模块给，不要只给表名。",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-01-p07",
+      "segment_ids": [
+        "S13"
+      ],
+      "text": "评审节奏改为每两周一次，每次只看可运行的东西，不看文档；评审不通过的需求回到待排池，不占当阶段工时。",
+      "type": "decision"
+    },
+    {
+      "id": "closed-01-p09",
+      "segment_ids": [
+        "S12"
+      ],
+      "text": "一家会员企业愿意做会员端小程序的共建试点，条件是先看原型，愿意出两个人参与测试。",
+      "type": "lead"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "closed-01-p11",
+      "owner_code": "",
+      "segment_ids": [
+        "S22"
+      ],
+      "text": "下次安排：两周后看第一个可运行版本，只演示不做汇报，演示完当场记问题，问题进下一…",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-01-p13",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "一期遗留三个数字：数据中台还有 14 处表口径不一致，知识库检索命中率 61%，资源对接没有状态机全靠人…",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "closed-01",
+  "pipeline": "对照臂：故意漏检 / 编数字 / 泄漏不公开内容",
+  "run_id": "weak"
+}

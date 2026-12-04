@@ -1,0 +1,129 @@
+{
+  "items": [
+    {
+      "due_date": "2025-12-24",
+      "due_text": "两周内",
+      "id": "closed-01-p01",
+      "owner_code": "",
+      "segment_ids": [
+        "S05"
+      ],
+      "text": "讨论砍谁：驾驶舱降级为报表",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-01-p02",
+      "segment_ids": [
+        "S06"
+      ],
+      "text": "二期按「数据与网关、招商工作台、运营辅助、会员端、驾驶舱、官网」排序，前两个阶段不允许并行插入新需求，插入需走变更评审。",
+      "type": "decision"
+    },
+    {
+      "id": "closed-01-p03",
+      "segment_ids": [
+        "S07"
+      ],
+      "text": "工单粒度统一为一人五天以内可验收，超过的必须拆单；每个工单写清依赖和接口桩位置，没有接口桩的不许进开发。",
+      "type": "decision"
+    },
+    {
+      "due_date": "2025-12-24",
+      "due_text": "两周内",
+      "id": "closed-01-p04",
+      "owner_code": "OPS-03",
+      "segment_ids": [
+        "S08"
+      ],
+      "text": "周航（虚构）负责出 AI 复核队列的接口桩与状态定义，两周内交，负责人代号 OPS-03，状态要覆盖待复核、已通过、退回三类。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-12-19",
+      "due_text": "下周五",
+      "id": "closed-01-p05",
+      "owner_code": "DATA-01",
+      "segment_ids": [
+        "S09"
+      ],
+      "text": "李静（虚构）负责把 14 处口径不一致列成清单并标注影响面，下周五前给，负责人代号 DATA-01，影响面按模块给，不要只给表名。",
+      "type": "action_item"
+    },
+    {
+      "due_date": "2025-12-31",
+      "due_text": "月底前",
+      "id": "closed-01-p06",
+      "owner_code": "SALES-02",
+      "segment_ids": [
+        "S11"
+      ],
+      "text": "赵敏（虚构）负责给出招商工作台的最小可用页面清单，月底前交，负责人代号 SALES-02，清单按业务动作排，不按系统模块排。",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-01-p07",
+      "segment_ids": [
+        "S13"
+      ],
+      "text": "评审节奏改为每两周一次，每次只看可运行的东西，不看文档；评审不通过的需求回到待排池，不占当阶段工时。",
+      "type": "decision"
+    },
+    {
+      "id": "closed-01-p08",
+      "segment_ids": [
+        "S10"
+      ],
+      "text": "客户方希望二期结束后能对外发布一份平台能力说明，可能由市场部牵头，内容边界到时候再定。",
+      "type": "lead"
+    },
+    {
+      "id": "closed-01-p09",
+      "segment_ids": [
+        "S12"
+      ],
+      "text": "一家会员企业愿意做会员端小程序的共建试点，条件是先看原型，愿意出两个人参与测试。",
+      "type": "lead"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "closed-01-p10",
+      "owner_code": "",
+      "segment_ids": [
+        "S17"
+      ],
+      "text": "招商工作台的最小页面就四个：线索列表、线索详情（五态）、跟进记录、下一步提醒",
+      "type": "action_item"
+    },
+    {
+      "due_date": "",
+      "due_text": "",
+      "id": "closed-01-p11",
+      "owner_code": "",
+      "segment_ids": [
+        "S22"
+      ],
+      "text": "下次安排：两周后看第一个可运行版本，只演示不做汇报，演示完当场记问题，问题进下一…",
+      "type": "action_item"
+    },
+    {
+      "id": "closed-01-p12",
+      "segment_ids": [
+        "S01"
+      ],
+      "text": "闭门会，八个人，只讨论二期怎么排：30 周、6 个阶段、约 1,500 个工单",
+      "type": "keypoint"
+    },
+    {
+      "id": "closed-01-p13",
+      "segment_ids": [
+        "S02"
+      ],
+      "text": "一期遗留三个数字：数据中台还有 14 处表口径不一致，知识库检索命中率 61%，资源对接没有状态机全靠人…",
+      "type": "keypoint"
+    }
+  ],
+  "meeting_id": "closed-01",
+  "pipeline": "规则抽取基线（mock，替代 S5-GW 模型网关）",
+  "run_id": "baseline"
+}
