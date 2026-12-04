@@ -45,6 +45,17 @@ def test_minutes_length_between_3000_and_20000(mid):
 
 
 @pytest.mark.parametrize("mid", IDS)
+def test_minutes_cjk_chars_also_above_3000(mid):
+    """按「汉字数」这种更严的口径复核也不会掉到 3,000 以下（标点不计）。"""
+    import re
+
+    with open(os.path.join(MINUTES, f"{mid}.md"), encoding="utf-8") as f:
+        text = f.read()
+    cjk = len(re.findall(r"[\u4e00-\u9fff]", text))
+    assert cjk >= 3000, f"{mid} 汉字只有 {cjk}"
+
+
+@pytest.mark.parametrize("mid", IDS)
 def test_minutes_have_confidential_section_and_relative_dates(mid):
     with open(os.path.join(MINUTES, f"{mid}.md"), encoding="utf-8") as f:
         text = f.read()

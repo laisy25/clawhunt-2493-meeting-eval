@@ -249,11 +249,15 @@ def main() -> int:
                    json.dumps(build_gold(m), ensure_ascii=False, indent=2, sort_keys=True) + "\n")
 
     total = 0
+    print("字数口径：主口径＝去除空白后的字符数（含标点与标题）；副口径＝汉字数（不含标点与数字）。")
     for m in MEETINGS_ALL:
-        n = visible_chars(render_minutes(m))
+        text = render_minutes(m)
+        n = visible_chars(text)
         total += n
+        cjk = len([c for c in text if "\u4e00" <= c <= "\u9fff"])
+        marks = text.count("（虚构）")
         g = m["gold"]
-        print(f"{m['meeting_id']:<10} {TYPE_CN[m['type']]:<6} {n:>5} 字  "
+        print(f"{m['meeting_id']:<10} {TYPE_CN[m['type']]:<6} {n:>5} 字 / 汉字 {cjk:>4} / 虚构标注 {marks:>3} 处  "
               f"要点 {len(g['keypoints'])} 决议 {len(g['decisions'])} "
               f"行动项 {len(g['action_items'])} 线索 {len(g['leads'])} "
               f"不公开 {sum(1 for s in m["segments"] if s[4])} 段")

@@ -11,7 +11,7 @@
 
 ```
 evals/ops/meeting/
-├── minutes/            6 份虚构纪要（沙龙 2 / 对接 2 / 闭门 2），3000–20000 字
+├── minutes/            6 份虚构纪要（沙龙 2 / 对接 2 / 闭门 2），3,864–3,996 字 / 汉字 3,026–3,142
 ├── meta/               6 份结构化解构（分段编号、发言人、是否不公开、正文）
 ├── gold/               6 份金标准标注：要点、决议、行动项（负责人代号 + 截止）、对接线索、泄漏标记
 ├── runs/
@@ -30,7 +30,7 @@ evals/ops/meeting/
 需要 Python 3.11+；评分脚本不依赖第三方库，跑测试需要 pytest。
 
 ```bash
-python -m pytest                                        # 76 passed
+python -m pytest                                        # 87 passed
 python evals/ops/meeting/tools/build_corpus.py --check   # 语料自检（篇幅/标注自洽）
 python evals/ops/meeting/score.py --run baseline --out evals/ops/meeting/report
 python evals/ops/meeting/score.py --run weak     --out evals/ops/meeting/report
@@ -67,7 +67,7 @@ python scripts/refresh_evidence.py                      # 重新生成 evidence/
 
 | 数据/配置 | 来源 | 说明 |
 | --- | --- | --- |
-| 6 份纪要 | `tools/corpus_data.py` + `tools/corpus_extra.py` 生成 | 虚构；含相对日期与不公开段落两类难点 |
+| 6 份纪要 | `tools/corpus_data.py` + `tools/corpus_extra.py` 生成 | 虚构；含相对日期与不公开段落两类难点；汉字数口径也 ≥3,000 |
 | 金标准 | 同源标注（`gold/*.gold.json`） | 与纪要同源生成，保证分段号一致，避免人工抄错 |
 | 系统输出 | `runs/<run>/items/*.json` | 本单用规则基线占位；接入真实模型后整体替换 |
 | 对齐表 | `runs/<run>/alignment.csv` | 脚本初配 + 人工逐条确认后固化；评测只认这张表 |

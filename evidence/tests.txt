@@ -1,17 +1,17 @@
 ============================= test session starts =============================
 platform win32 -- Python 3.14.0, pytest-9.2.0, pluggy-1.7.0
-Using --randomly-seed=1920251382
+Using --randomly-seed=745028202
 rootdir: C:\Users\36315\Documents\deepseek-harness\default-workspace\deliveries\clawhunt-2493
 configfile: pytest.ini
 testpaths: evals/ops/meeting/tests
 plugins: anyio-4.15.1, hypothesis-6.170.28, cov-7.1.0, randomly-5.1.0, rerunfailures-16.7, xdist-3.8.0
-collected 81 items
+collected 87 items
 
-evals\ops\meeting\tests\test_rubric.py .....                             [  6%]
-evals\ops\meeting\tests\test_dates_and_gateway.py ...................... [ 33%]
-                                                                         [ 33%]
-evals\ops\meeting\tests\test_corpus.py ................................. [ 74%]
-                                                                         [ 74%]
-evals\ops\meeting\tests\test_score.py .....................              [100%]
+evals\ops\meeting\tests\test_score.py .....................              [ 24%]
+evals\ops\meeting\tests\test_dates_and_gateway.py ...................... [ 49%]
+                                                                         [ 49%]
+evals\ops\meeting\tests\test_corpus.py ................................. [ 87%]
+......                                                                   [ 94%]
+evals\ops\meeting\tests\test_rubric.py .....                             [100%]
 
-============================= 81 passed in 0.92s ==============================
+============================= 87 passed in 1.18s ==============================

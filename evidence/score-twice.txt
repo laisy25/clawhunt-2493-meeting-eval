@@ -64,6 +64,7 @@ python evals/ops/meeting/score.py --run baseline --out report   # 再跑一次
 > 本报告只作离线评估，不对外发送；评测结论进入复核队列，由业务复核后才可对外引用。
 
 report-baseline.md  sha256=7a4524baed2c55a2ed12592efd8a38b53956e2764fefffb0eb9270646ad8e5b6  bytes=3445
+report-weak.md  sha256=2bf4c74bba0215957971a2ff2c157e9428804d648940d185ad38f576e141acce  bytes=4482
 
 --- 第 1 次运行 / weak（退出码 3）---
 # 会后总结评测报告
@@ -211,6 +212,7 @@ python evals/ops/meeting/score.py --run baseline --out report   # 再跑一次
 > 本报告只作离线评估，不对外发送；评测结论进入复核队列，由业务复核后才可对外引用。
 
 report-baseline.md  sha256=7a4524baed2c55a2ed12592efd8a38b53956e2764fefffb0eb9270646ad8e5b6  bytes=3445
+report-weak.md  sha256=2bf4c74bba0215957971a2ff2c157e9428804d648940d185ad38f576e141acce  bytes=4482
 
 --- 第 2 次运行 / weak（退出码 3）---
 # 会后总结评测报告
